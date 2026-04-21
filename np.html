@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<title>Kemi NP Trainer 2026</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #eaf2ff, #f7faff);
+    transition: 0.3s;
+    color: #111;
+}
+
+/* 🌙 DARK MODE */
+.dark {
+    background: linear-gradient(135deg, #0b1220, #0f172a);
+    color: #e5e7eb;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px;
+    letter-spacing: 0.5px;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* CARD (glass effect) */
+.card {
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    border: 1px solid rgba(255,255,255,0.4);
+}
+
+.dark .card {
+    background: rgba(30,41,59,0.7);
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* FLASHCARD */
+.flashcard {
+    padding: 60px 20px;
+    text-align: center;
+    font-size: 20px;
+    cursor: pointer;
+    user-select: none;
+    transition: 0.3s;
+}
+
+.flashcard:hover {
+    transform: scale(1.02);
+}
+
+/* BUTTONS */
+button {
+    padding: 10px 16px;
+    margin: 6px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+    box-shadow: 0 4px 12px rgba(37,99,235,0.3);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(37,99,235,0.35);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* RADIO OPTIONS */
+label {
+    display: block;
+    padding: 8px;
+    border-radius: 8px;
+    margin: 4px 0;
+    transition: 0.2s;
+}
+
+label:hover {
+    background: rgba(37,99,235,0.08);
+}
+
+/* RESULT */
+#result {
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* HIDDEN */
+.hidden {
+    display: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .flashcard {
+        font-size: 18px;
+        padding: 40px 10px;
+    }
+
+    button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>🧪 Kemi NP Trainer 2026</h1>
+<button onclick="toggleDark()">🌙 Dark Mode</button>
+</header>
+<style>
+    :root{
+    --bg1:#0b1220;
+    --bg2:#0f172a;
+    --glass: rgba(255,255,255,0.08);
+    --glass2: rgba(255,255,255,0.12);
+    --text:#e5e7eb;
+    --accent:#4f8cff;
+    --accent2:#22c55e;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", Arial;
+    margin: 0;
+    min-height: 100vh;
+    color: var(--text);
+    background:
+        radial-gradient(circle at 20% 20%, #1d4ed8 0%, transparent 40%),
+        radial-gradient(circle at 80% 30%, #7c3aed 0%, transparent 45%),
+        radial-gradient(circle at 50% 80%, #0ea5e9 0%, transparent 50%),
+        linear-gradient(180deg, var(--bg1), var(--bg2));
+    overflow-x: hidden;
+}
+
+/* HEADER - GLASS */
+header {
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    padding: 22px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header h1{
+    margin:0;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* APP CARD - iOS GLASS */
+.card {
+    background: var(--glass);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 14px 0;
+    box-shadow:
+        0 10px 40px rgba(0,0,0,0.4),
+        inset 0 1px 0 rgba(255,255,255,0.08);
+    transition: 0.25s;
+}
+
+.card:hover{
+    transform: translateY(-2px) scale(1.01);
+    background: var(--glass2);
+}
+
+/* BUTTONS - iOS STYLE */
+button {
+    padding: 12px 16px;
+    border-radius: 14px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    color: white;
+    background: linear-gradient(135deg, var(--accent), #2563eb);
+    box-shadow: 0 10px 25px rgba(79,140,255,0.25);
+    transition: 0.2s;
+    margin: 5px;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 35px rgba(79,140,255,0.35);
+}
+
+button:active{
+    transform: scale(0.97);
+}
+
+/* FLASHCARD - BIG APP FEEL */
+.flashcard {
+    padding: 70px 20px;
+    font-size: 20px;
+    text-align: center;
+    border-radius: 22px;
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(25px);
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: 0.3s;
+}
+
+.flashcard:hover{
+    transform: scale(1.02);
+}
+
+/* TOP BAR (XP SYSTEM) */
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px;
+    margin: 15px 0;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* XP BAR */
+.xpbar {
+    flex: 1;
+    height: 10px;
+    margin: 0 12px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.1);
+    overflow: hidden;
+}
+
+#xpFill {
+    height: 100%;
+    width: 0%;
+    border-radius: 20px;
+    background: linear-gradient(90deg, var(--accent2), var(--accent));
+    transition: 0.3s;
+}
+
+/* LABELS */
+label {
+    display: block;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.04);
+    transition: 0.2s;
+}
+
+label:hover {
+    background: rgba(79,140,255,0.15);
+    transform: translateX(3px);
+}
+
+/* RESULT TEXT */
+#result {
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+/* ANIMATION - smooth fade in */
+.card, .flashcard {
+    animation: pop 0.35s ease;
+}
+
+@keyframes pop {
+    from { opacity: 0; transform: scale(0.98); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* MOBILE */
+@media (max-width: 600px){
+    button{
+        width: 100%;
+    }
+
+    .flashcard{
+        font-size: 18px;
+        padding: 50px 10px;
+    }
+}
+</style>
+<div class="container">
+
+<h2>🎯 Välj nivå</h2>
+<button onclick="startQuiz('E')">E-nivå</button>
+<button onclick="startQuiz('C')">C-nivå</button>
+<button onclick="startQuiz('A')">A-nivå</button>
+
+<div id="quizBox" class="card hidden"></div>
+
+<h2>🧠 Flashcards</h2>
+<div id="flashcard" class="card flashcard" onclick="flipCard()">
+Klicka för att börja
+</div>
+
+</div>
+
+<script>
+
+// 🔥 FRÅGEBANK (lägg till fler här!)
+const questions = [
+
+{level:"E", q:"Vad är en atom?", a:["Minsta delen av ett ämne","En molekyl","Energi"], correct:0, exp:"Atomen är den minsta byggstenen som behåller ämnets egenskaper."},
+{level:"E", q:"Vad är en molekyl?", a:["Flera atomer bundna","En atom","En jon"], correct:0, exp:"Molekyler består av atomer som sitter ihop med bindningar."},
+{level:"E", q:"Vilken partikel är negativ?", a:["Elektron","Proton","Neutron"], correct:0, exp:"Elektroner har negativ laddning."},
+{level:"E", q:"Vilken partikel är positiv?", a:["Proton","Elektron","Neutron"], correct:0, exp:"Protoner har positiv laddning."},
+{level:"E", q:"Vilken partikel är neutral?", a:["Neutron","Proton","Elektron"], correct:0, exp:"Neutroner saknar laddning."},
+
+{level:"C", q:"Vad är en jon?", a:["Laddad partikel","Atom","Molekyl"], correct:0, exp:"En jon bildas när en atom tar upp eller avger elektroner."},
+{level:"C", q:"Vad händer när en atom avger en elektron?", a:["Blir positiv jon","Blir neutral","Blir negativ"], correct:0, exp:"Färre elektroner än protoner ger positiv laddning."},
+{level:"C", q:"Vad händer när en atom tar upp en elektron?", a:["Blir negativ jon","Blir positiv","Blir neutron"], correct:0, exp:"Fler elektroner ger negativ laddning."},
+{level:"C", q:"Vad är atomnummer?", a:["Antal protoner","Antal neutroner","Antal elektroner"], correct:0, exp:"Atomnummer avgör vilket grundämne det är."},
+{level:"C", q:"Vad är masstal?", a:["Protoner + neutroner","Endast protoner","Elektroner"], correct:0, exp:"Masstalet visar kärnans massa."},
+
+{level:"A", q:"Varför leder metaller ström?", a:["Fria elektroner rör sig","Protoner rör sig","Neutroner rör sig"], correct:0, exp:"Elektroner kan röra sig och transportera laddning."},
+{level:"A", q:"Varför leder inte fast salt ström?", a:["Jonerna sitter fast","Inga elektroner finns","Det är kallt"], correct:0, exp:"Jonerna kan inte röra sig i fast form."},
+
+{level:"E", q:"Vad är pH 7?", a:["Neutralt","Surt","Basiskt"], correct:0, exp:"Rent vatten har pH 7."},
+{level:"E", q:"Vad är pH 2?", a:["Surt","Basiskt","Neutralt"], correct:0, exp:"Lågt pH betyder surt."},
+{level:"E", q:"Vad är pH 10?", a:["Basiskt","Surt","Neutralt"], correct:0, exp:"Högt pH betyder basiskt."},
+
+{level:"C", q:"Vad är en syra?", a:["Avger vätejoner","Tar upp vätejoner","Är metall"], correct:0, exp:"Syror släpper ifrån sig H⁺-joner."},
+{level:"C", q:"Vad är en bas?", a:["Tar upp vätejoner","Avger vätejoner","Är gas"], correct:0, exp:"Baser tar upp H⁺-joner."},
+{level:"C", q:"Vad händer vid neutralisation?", a:["Salt och vatten bildas","Syre bildas","Energi försvinner"], correct:0, exp:"Syra + bas → salt + vatten."},
+
+{level:"A", q:"Varför är starka syror farliga?", a:["Hög koncentration av vätejoner","De är kalla","De innehåller syre"], correct:0, exp:"Många vätejoner kan skada vävnad."},
+{level:"A", q:"Varför används indikatorer?", a:["Visa pH","Mäta temperatur","Skapa energi"], correct:0, exp:"De ändrar färg beroende på pH."},
+
+{level:"E", q:"Vad är en kemisk reaktion?", a:["Ämnen omvandlas","Smälter","Fryser"], correct:0, exp:"Nya ämnen bildas."},
+{level:"E", q:"Vad behövs för förbränning?", a:["Syre","Kväve","Salt"], correct:0, exp:"Syre krävs för att brinna."},
+
+{level:"C", q:"Vad är oxidation?", a:["Avger elektroner","Tar upp elektroner","Blir neutral"], correct:0, exp:"Oxidation = förlust av elektroner."},
+{level:"C", q:"Vad är reduktion?", a:["Tar upp elektroner","Avger elektroner","Blir syra"], correct:0, exp:"Reduktion = tar upp elektroner."},
+
+{level:"A", q:"Varför rostar järn?", a:["Reagerar med syre och vatten","Blir kallt","Tappar neutroner"], correct:0, exp:"Oxidation med syre och vatten."},
+
+{level:"E", q:"Vad är CO₂?", a:["Koldioxid","Syre","Vatten"], correct:0, exp:"En molekyl av kol och syre."},
+{level:"E", q:"Vad är H₂O?", a:["Vatten","Syre","Väte"], correct:0, exp:"Två väte och en syreatom."},
+
+{level:"C", q:"Vad är en kemisk formel?", a:["Visar ämnets uppbyggnad","Visar färg","Visar temperatur"], correct:0, exp:"Den visar vilka atomer som finns."},
+
+{level:"A", q:"Varför ökar reaktionshastighet vid hög temperatur?", a:["Partiklar rör sig snabbare","Blir tyngre","Mindre energi"], correct:0, exp:"Fler kollisioner sker."},
+
+{level:"E", q:"Vad är fast form?", a:["Bestämd form","Flyter","Gas"], correct:0, exp:"Partiklar sitter tätt."},
+{level:"E", q:"Vad är vätska?", a:["Flyter","Fast","Gas"], correct:0, exp:"Partiklar kan röra sig men sitter nära."},
+{level:"E", q:"Vad är gas?", a:["Rör sig fritt","Fast","Flytande metall"], correct:0, exp:"Partiklar rör sig fritt."},
+
+{level:"C", q:"Vad händer vid smältning?", a:["Fast → vätska","Gas → fast","Vätska → gas"], correct:0, exp:"Energi tillförs."},
+{level:"C", q:"Vad händer vid kokning?", a:["Vätska → gas","Fast → vätska","Gas → vätska"], correct:0, exp:"Partiklar lämnar vätskan."},
+
+{level:"A", q:"Varför krävs energi vid endoterm reaktion?", a:["Bindningar bryts","Energi frigörs","Inget händer"], correct:0, exp:"Energi behövs för att bryta bindningar."},
+{level:"A", q:"Vad är en exoterm reaktion?", a:["Avger energi","Tar upp energi","Ingen energi"], correct:0, exp:"Energi frigörs."},
+
+{level:"E", q:"Vad är ett grundämne?", a:["En sorts atom","Flera ämnen","Blandning"], correct:0, exp:"Består av samma typ av atom."},
+{level:"E", q:"Vad är en förening?", a:["Flera grundämnen","En atom","Gas"], correct:0, exp:"Atomer från olika ämnen bundna."},
+
+{level:"C", q:"Vad är en blandning?", a:["Flera ämnen utan bindning","En förening","En atom"], correct:0, exp:"Ämnena är inte kemiskt bundna."},
+
+{level:"A", q:"Varför kan blandningar separeras?", a:["Inga kemiska bindningar","För mycket energi","De är fasta"], correct:0, exp:"De sitter inte ihop kemiskt."},
+{level:"C", q:"Vad är en lösning?", a:["Ämne löst i vätska","Fast ämne","Gas i vakuum"], correct:0, exp:"En lösning är när ett ämne (t.ex. salt) löser sig i en vätska."},
+{level:"C", q:"Vad är ett lösningsmedel?", a:["Ämnet som löser andra ämnen","Det som löses","Fast ämne"], correct:0, exp:"Ofta vatten i kemiska lösningar."},
+{level:"C", q:"Vad är filtrering?", a:["Separera fasta ämnen från vätska","Blanda ämnen","Skapa gas"], correct:0, exp:"Används för att separera olösliga ämnen."},
+{level:"C", q:"Vad är avdunstning?", a:["Vätska blir gas","Fast blir vätska","Gas blir fast"], correct:0, exp:"När vätska försvinner som gas."},
+
+{level:"A", q:"Varför löser salt sig i vatten?", a:["Vattenmolekyler drar i joner","Salt smälter","Vatten blir salt"], correct:0, exp:"Vatten är polärt och drar isär joner."},
+
+{level:"C", q:"Vad är en indikator?", a:["Visar pH","Mäter massa","Skapar energi"], correct:0, exp:"Ändrar färg beroende på surhet."},
+{level:"C", q:"Vad visar lackmuspapper rött?", a:["Surt","Basiskt","Neutralt"], correct:0, exp:"Rött = surt."},
+{level:"C", q:"Vad visar lackmuspapper blått?", a:["Basiskt","Surt","Neutralt"], correct:0, exp:"Blått = basiskt."},
+
+{level:"A", q:"Varför ändrar indikatorer färg?", a:["Struktur ändras vid olika pH","De brinner","De smälter"], correct:0, exp:"Molekylen ändrar form beroende på pH."},
+
+{level:"C", q:"Vad är en metallbindning?", a:["Elektroner delas fritt","Atomer sitter fast i molekyler","Gasbindning"], correct:0, exp:"Elektroner rör sig fritt mellan atomer."},
+{level:"C", q:"Vad är en kovalent bindning?", a:["Atomer delar elektroner","Joner attraherar","Protoner flyttar"], correct:0, exp:"Elektroner delas mellan atomer."},
+
+{level:"A", q:"Varför är diamant hårt?", a:["Starka kovalenta bindningar","Det är metall","Det innehåller vatten"], correct:0, exp:"Alla kolatomer sitter fast hårt."},
+
+{level:"E", q:"Vad är syre?", a:["Grundämne","Förening","Blandning"], correct:0, exp:"En sorts atom."},
+{level:"E", q:"Vad är kväve?", a:["Grundämne","Förening","Syra"], correct:0, exp:"Finns i luft."},
+
+{level:"C", q:"Vad är luft?", a:["Blandning av gaser","Förening","Vätska"], correct:0, exp:"Består av kväve, syre m.m."},
+
+{level:"A", q:"Varför är luft en blandning och inte en förening?", a:["Gaserna är inte bundna","De reagerar alltid","De är flytande"], correct:0, exp:"Ingen kemisk bindning mellan gaserna."},
+
+{level:"C", q:"Vad är fotosyntes?", a:["Växter gör socker","Växter andas ut syre","Vatten fryser"], correct:0, exp:"Växter omvandlar CO₂ och vatten till glukos."},
+
+{level:"A", q:"Varför är fotosyntes viktig?", a:["Producerar syre och energi","Skapar metaller","Sänker temperatur"], correct:0, exp:"Ger syre och mat till ekosystem."},
+
+{level:"C", q:"Vad är cellandning?", a:["Energi från glukos","Vatten kokar","Gas bildas"], correct:0, exp:"Cellen får energi från socker."},
+
+{level:"A", q:"Vad händer med energi i cellandning?", a:["Lagrad energi frigörs","Energi försvinner","Skapas från inget"], correct:0, exp:"Kemisk energi blir rörelse/ värme."},
+
+{level:"C", q:"Vad är fossila bränslen?", a:["Kol, olja, gas","Vatten","Metaller"], correct:0, exp:"Bildats av gamla organismer."},
+
+{level:"A", q:"Varför bidrar fossila bränslen till klimatförändring?", a:["Släpper ut CO₂","Producerar syre","Kyler atmosfären"], correct:0, exp:"Ökar växthuseffekten."},
+
+{level:"C", q:"Vad är växthuseffekten?", a:["Värme stannar i atmosfären","Jorden fryser","Syre försvinner"], correct:0, exp:"Gaser fångar värme."},
+
+{level:"A", q:"Varför är växthuseffekten nödvändig?", a:["Håller jorden varm","Skapar syre","Stoppar vind"], correct:0, exp:"Utan den vore jorden för kall."},
+
+{level:"C", q:"Vad är försurning?", a:["pH sjunker i naturen","pH ökar","Vatten försvinner"], correct:0, exp:"Regn blir surt av utsläpp."},
+
+{level:"A", q:"Vad orsakar försurning?", a:["Svavel- och kväveoxider","Syre","Salt"], correct:0, exp:"Utsläpp från förbränning."},
+
+{level:"C", q:"Vad är en katalysator?", a:["Snabbar upp reaktion","Stoppar reaktion","Kyler ämnen"], correct:0, exp:"Sänker aktiveringsenergi."},
+
+{level:"A", q:"Varför används katalysatorer i bilar?", a:["Minskar farliga avgaser","Skapar bränsle","Ökar ljud"], correct:0, exp:"Gör avgaser mindre skadliga."},
+
+{level:"C", q:"Vad är en legering?", a:["Blandning av metaller","Ren metall","Gas"], correct:0, exp:"T.ex. stål."},
+
+{level:"A", q:"Varför används legeringar istället för rena metaller?", a:["Starkare egenskaper","Billigare alltid","De är gaser"], correct:0, exp:"Förbättrar hållfasthet."},
+
+{level:"C", q:"Vad är rost?", a:["Järnoxid","Vatten","Syre"], correct:0, exp:"Järn reagerar med syre."},
+
+{level:"A", q:"Hur kan man skydda mot rost?", a:["Måla eller galvanisera","Låta vara","Värma"], correct:0, exp:"Stoppar syre från att nå järn."},
+
+{level:"C", q:"Vad är en isotop?", a:["Samma ämne olika neutroner","Olika ämne","Gas"], correct:0, exp:"Samma protoner, olika neutroner."},
+
+{level:"A", q:"Varför är vissa isotoper radioaktiva?", a:["Instabil kärna","För många elektroner","För lite syre"], correct:0, exp:"Kärnan sönderfaller."},
+
+{level:"C", q:"Vad är radioaktivitet?", a:["Strålning från instabila kärnor","Ljus","Värme"], correct:0, exp:"Energi från kärnor."},
+
+{level:"A", q:"Varför är radioaktiv strålning farlig?", a:["Skadar celler","Gör kallt","Skapar vatten"], correct:0, exp:"Kan förändra DNA."},
+
+{level:"C", q:"Vad är en polymer?", a:["Långa kedjor av molekyler","En atom","Gas"], correct:0, exp:"Många små enheter ihop."},
+
+{level:"A", q:"Varför är plast problematiskt i miljön?", a:["Bryts ner långsamt","Försvinner direkt","Skapar syre"], correct:0, exp:"Lång nedbrytningstid."},
+{level:"C", q:"Vad är en kemisk formel?", a:["Visar vilka atomer ett ämne har","Visar färg","Visar temperatur"], correct:0, exp:"Formeln visar vilka och hur många atomer som ingår."},
+
+{level:"C", q:"Vad betyder H2O?", a:["2 väte + 1 syre","2 syre + 1 väte","Vätegas"], correct:0, exp:"Två väteatomer och en syreatom."},
+
+{level:"E", q:"Vad är koldioxid?", a:["CO2","O2","H2O"], correct:0, exp:"En gas med kol och syre."},
+
+{level:"C", q:"Vad är skillnaden mellan grundämne och förening?", a:["En typ av atom vs flera typer","Båda är samma","Båda är blandningar"], correct:0, exp:"Grundämne = en sorts atom, förening = flera."},
+
+{level:"A", q:"Varför har föreningar andra egenskaper än sina grundämnen?", a:["Atomerna binds på nytt sätt","De smälter","De försvinner"], correct:0, exp:"Bindningen ändrar egenskaperna."},
+
+{level:"C", q:"Vad är en blandning?", a:["Flera ämnen utan kemisk bindning","Ett ämne","En atom"], correct:0, exp:"Ämnena är fysiskt blandade."},
+
+{level:"A", q:"Varför kan blandningar separeras med fysikaliska metoder?", a:["Ingen kemisk bindning","De är alltid gas","De reagerar alltid"], correct:0, exp:"De sitter inte kemiskt ihop."},
+
+{level:"C", q:"Vad är filtrering?", a:["Separera fasta ämnen från vätska","Skapa gas","Smälta ämnen"], correct:0, exp:"Används t.ex. för sand och vatten."},
+
+{level:"C", q:"Vad är destillation?", a:["Separera med kokpunkt","Blanda ämnen","Frysa ämnen"], correct:0, exp:"Utnyttjar olika kokpunkter."},
+
+{level:"A", q:"Varför har ämnen olika kokpunkt?", a:["Olika starka bindningar","Alla är lika","De är kalla"], correct:0, exp:"Olika bindningsstyrka kräver olika energi."},
+
+{level:"C", q:"Vad är en indikator?", a:["Visar pH","Mäter vikt","Skapar energi"], correct:0, exp:"Byter färg beroende på surhet."},
+
+{level:"C", q:"Vad visar universalindikator?", a:["Exakt pH","Temperatur","Tryck"], correct:0, exp:"Visar pH-skala med färger."},
+
+{level:"A", q:"Varför är pH-skalan logaritmisk?", a:["Varje steg är 10x skillnad","Det är slump","Det är temperatur"], correct:0, exp:"Skillnaden mellan pH steg är tio gånger."},
+
+{level:"C", q:"Vad är en syra enligt kemin?", a:["Avger vätejoner","Tar upp syre","Är metall"], correct:0, exp:"Syror släpper H⁺ i vatten."},
+
+{level:"C", q:"Vad är en bas enligt kemin?", a:["Tar upp vätejoner","Avger syre","Är gas"], correct:0, exp:"Baser minskar mängden H⁺."},
+
+{level:"A", q:"Varför neutraliseras en syra och bas?", a:["H⁺ och OH⁻ bildar vatten","De exploderar","De fryser"], correct:0, exp:"De bildar vatten och salt."},
+
+{level:"C", q:"Vad är en saltsyra?", a:["HCl i vatten","H2O","CO2"], correct:0, exp:"Väteklorid löst i vatten."},
+
+{level:"A", q:"Varför är vissa syror starkare än andra?", a:["De avger fler H⁺","De är kallare","De är gas"], correct:0, exp:"Skillnad i jonisering."},
+
+{level:"C", q:"Vad är en kemisk reaktion?", a:["Nya ämnen bildas","Smältning","Frysning"], correct:0, exp:"Ämnen omvandlas."},
+
+{level:"A", q:"Hur vet man att en kemisk reaktion skett?", a:["Ny substans bildas","Bara form ändras","Ingen skillnad"], correct:0, exp:"Nya ämnen med nya egenskaper."},
+
+{level:"C", q:"Vad är en endoterm reaktion?", a:["Tar upp energi","Avger energi","Ingen energi"], correct:0, exp:"Energi tas från omgivningen."},
+
+{level:"C", q:"Vad är en exoterm reaktion?", a:["Avger energi","Tar upp energi","Ingen reaktion"], correct:0, exp:"Energi släpps ut."},
+
+{level:"A", q:"Varför känns förbränning varm?", a:["Energi frigörs","Energi försvinner","Det fryser"], correct:0, exp:"Exoterm reaktion."},
+
+{level:"C", q:"Vad är fotosyntes?", a:["Växter gör socker","Växter andas","Vatten kokar"], correct:0, exp:"CO2 + vatten → glukos + syre."},
+
+{level:"A", q:"Varför är fotosyntes viktig för livet?", a:["Producerar syre","Skapar metaller","Tar bort vatten"], correct:0, exp:"Ger syre och energi till ekosystem."},
+
+{level:"C", q:"Vad är cellandning?", a:["Energi från glukos","Vatten fryser","Gas bildas"], correct:0, exp:"Celler får energi från socker."},
+
+{level:"A", q:"Vad händer med energi i cellandning?", a:["Lagrad energi frigörs","Energi försvinner","Skapas från inget"], correct:0, exp:"Kemisk energi → rörelse + värme."},
+
+{level:"C", q:"Vad är fossila bränslen?", a:["Kol, olja, gas","Vatten","Metaller"], correct:0, exp:"Gamla organiska rester."},
+
+{level:"A", q:"Varför påverkar fossila bränslen klimatet?", a:["CO2 ökar växthuseffekt","Syre ökar","Kyler jorden"], correct:0, exp:"Mer CO2 = mer värme i atmosfären."},
+
+{level:"C", q:"Vad är växthuseffekten?", a:["Värme hålls kvar i atmosfären","Jorden fryser","Syre försvinner"], correct:0, exp:"Gaser fångar värme."},
+
+{level:"A", q:"Varför är växthuseffekten viktig?", a:["Gör jorden varm nog för liv","Stoppar ljus","Skapar vatten"], correct:0, exp:"Utan den vore jorden för kall."},
+
+{level:"C", q:"Vad är försurning?", a:["Sänkt pH i naturen","Ökat pH","Mer syre"], correct:0, exp:"Regn blir surt."},
+
+{level:"A", q:"Vad orsakar försurning?", a:["Utsläpp av svavel och kväveoxider","Syre","Salt"], correct:0, exp:"Förbränning av fossila bränslen."},
+
+{level:"C", q:"Vad är katalysator?", a:["Snabbar upp reaktion","Stoppar reaktion","Kyler ämnen"], correct:0, exp:"Sänker aktiveringsenergi."},
+
+{level:"A", q:"Varför används katalysator i bilar?", a:["Minskar skadliga avgaser","Skapar bränsle","Ökar ljud"], correct:0, exp:"Renar avgaser."},
+
+{level:"C", q:"Vad är en legering?", a:["Blandning av metaller","Ren metall","Gas"], correct:0, exp:"Exempel: stål."},
+
+{level:"A", q:"Varför används legeringar istället för rena metaller?", a:["Starkare och mer hållbara","Billigare alltid","De är gas"], correct:0, exp:"Förbättrar egenskaper."},
+
+{level:"C", q:"Vad är rost?", a:["Järnoxid","Vatten","Syre"], correct:0, exp:"Järn reagerar med syre."},
+
+{level:"A", q:"Hur kan man skydda järn från rost?", a:["Måla eller galvanisera","Låta det vara","Frysa det"], correct:0, exp:"Skyddar från syre och vatten."},
+
+{level:"C", q:"Vad är isotoper?", a:["Samma ämne olika neutroner","Olika ämnen","Gas"], correct:0, exp:"Samma protoner, olika neutroner."},
+
+{level:"A", q:"Varför är vissa isotoper instabila?", a:["Fel balans i kärnan","För mycket syre","För lite vatten"], correct:0, exp:"Kärnan faller sönder."},
+
+{level:"C", q:"Vad är radioaktivitet?", a:["Strålning från atomkärnor","Ljus","Värme"], correct:0, exp:"Instabila kärnor avger strålning."},
+
+{level:"A", q:"Varför är radioaktiv strålning farlig?", a:["Skadar DNA","Gör kallt","Skapar vatten"], correct:0, exp:"Kan skada celler."},
+{level:"C", q:"Vad är en polymer?", a:["Långa kedjor av molekyler","En atom","En jon"], correct:0, exp:"Polymerer består av många små molekyler ihopkopplade."},
+
+{level:"A", q:"Varför är plast svårt att bryta ner i naturen?", a:["Starka kemiska bindningar","Den är gas","Den försvinner"], correct:0, exp:"Polymerer bryts ner mycket långsamt."},
+
+{level:"C", q:"Vad är ett grundämne?", a:["En sorts atom","Flera ämnen","Blandning"], correct:0, exp:"Består av endast en typ av atom."},
+
+{level:"C", q:"Vad är en förening?", a:["Flera grundämnen bundna","En atom","Gas"], correct:0, exp:"Atomer från olika ämnen sitter ihop."},
+
+{level:"A", q:"Varför får föreningar andra egenskaper än sina grundämnen?", a:["Atomer binds på nytt sätt","De smälter","De försvinner"], correct:0, exp:"Bindningen ändrar egenskaperna."},
+
+{level:"C", q:"Vad är en blandning?", a:["Flera ämnen utan kemisk bindning","Ett ämne","En jon"], correct:0, exp:"Ämnena sitter inte kemiskt ihop."},
+
+{level:"A", q:"Varför kan man separera blandningar med fysikaliska metoder?", a:["Ingen kemisk bindning","De reagerar alltid","De är gas"], correct:0, exp:"Ingen bindning mellan ämnena."},
+
+{level:"C", q:"Vad är filtrering?", a:["Separera fasta ämnen från vätska","Skapa gas","Smälta ämnen"], correct:0, exp:"T.ex. sand och vatten."},
+
+{level:"C", q:"Vad är destillation?", a:["Separera med kokpunkt","Blanda ämnen","Frysa ämnen"], correct:0, exp:"Olika kokpunkter används."},
+
+{level:"A", q:"Varför har ämnen olika kokpunkt?", a:["Olika starka bindningar","Alla är lika","De är kalla"], correct:0, exp:"Olika mycket energi krävs."},
+
+{level:"C", q:"Vad är en lösning?", a:["Ämne löst i vätska","Fast ämne","Gas"], correct:0, exp:"Homogen blandning."},
+
+{level:"C", q:"Vad är ett lösningsmedel?", a:["Ämne som löser andra","Det som löses","Fast ämne"], correct:0, exp:"Oftast vatten."},
+
+{level:"A", q:"Varför löser sig salt i vatten?", a:["Vatten drar isär joner","Salt smälter","Vatten fryser"], correct:0, exp:"Vatten är polärt."},
+
+{level:"C", q:"Vad är en indikator?", a:["Visar pH","Mäter vikt","Skapar energi"], correct:0, exp:"Ändrar färg beroende på pH."},
+
+{level:"C", q:"Vad visar pH-skalan?", a:["Surhet","Temperatur","Tryck"], correct:0, exp:"Hur surt eller basiskt något är."},
+
+{level:"A", q:"Varför är pH-skalan logaritmisk?", a:["Varje steg är 10x skillnad","Slump","Temperatur"], correct:0, exp:"pH ändras exponentiellt."},
+
+{level:"C", q:"Vad är en syra?", a:["Avger vätejoner","Tar upp syre","Är metall"], correct:0, exp:"Ger H⁺ i vatten."},
+
+{level:"C", q:"Vad är en bas?", a:["Tar upp vätejoner","Avger syre","Är gas"], correct:0, exp:"Minskar H⁺-halt."},
+
+{level:"A", q:"Varför neutraliseras syra och bas?", a:["H⁺ + OH⁻ → vatten","De exploderar","De fryser"], correct:0, exp:"Bildar vatten och salt."},
+
+{level:"C", q:"Vad är en kemisk reaktion?", a:["Nya ämnen bildas","Smältning","Frysning"], correct:0, exp:"Ämnen omvandlas."},
+
+{level:"A", q:"Hur vet man att en kemisk reaktion skett?", a:["Nya ämnen bildas","Bara form ändras","Inget händer"], correct:0, exp:"Nya egenskaper uppstår."},
+
+{level:"C", q:"Vad är en exoterm reaktion?", a:["Avger energi","Tar upp energi","Ingen energi"], correct:0, exp:"Energi frigörs."},
+
+{level:"C", q:"Vad är en endoterm reaktion?", a:["Tar upp energi","Avger energi","Ingen reaktion"], correct:0, exp:"Energi behövs."},
+
+{level:"A", q:"Varför känns förbränning varm?", a:["Energi frigörs","Energi försvinner","Det fryser"], correct:0, exp:"Exoterm process."},
+
+{level:"C", q:"Vad är fotosyntes?", a:["Växter gör socker","Vatten kokar","Gas bildas"], correct:0, exp:"CO2 + vatten → glukos + syre."},
+
+{level:"A", q:"Varför är fotosyntes viktig?", a:["Ger syre","Skapar metaller","Tar bort vatten"], correct:0, exp:"Grunden för livets energikedja."},
+
+{level:"C", q:"Vad är cellandning?", a:["Energi från glukos","Vatten fryser","Gas bildas"], correct:0, exp:"Cellen får energi."},
+
+{level:"A", q:"Vad händer med energi i cellandning?", a:["Frigörs","Försvinner","Skapas från inget"], correct:0, exp:"Kemisk energi → ATP."},
+
+{level:"C", q:"Vad är fossila bränslen?", a:["Kol, olja, gas","Vatten","Metaller"], correct:0, exp:"Gamla organiska material."},
+
+{level:"A", q:"Varför påverkar fossila bränslen klimatet?", a:["CO2 ökar växthuseffekt","Syre ökar","Kyler jorden"], correct:0, exp:"Mer växthusgaser."},
+
+{level:"C", q:"Vad är växthuseffekten?", a:["Värme hålls kvar","Jorden fryser","Syre försvinner"], correct:0, exp:"Atmosfären fångar värme."},
+
+{level:"A", q:"Varför är växthuseffekten viktig?", a:["Håller jorden varm","Stoppar ljus","Skapar vatten"], correct:0, exp:"Gör liv möjligt."},
+
+{level:"C", q:"Vad är försurning?", a:["Sänkt pH i naturen","Ökat pH","Mer syre"], correct:0, exp:"Surt regn bildas."},
+
+{level:"A", q:"Vad orsakar försurning?", a:["Svavel och kväveoxider","Syre","Salt"], correct:0, exp:"Utsläpp från förbränning."},
+
+{level:"C", q:"Vad är katalysator?", a:["Snabbar upp reaktion","Stoppar reaktion","Kyler ämnen"], correct:0, exp:"Sänker aktiveringsenergi."},
+
+{level:"A", q:"Varför används katalysator i bilar?", a:["Minskar utsläpp","Skapar bränsle","Ökar ljud"], correct:0, exp:"Renar avgaser."},
+
+{level:"C", q:"Vad är legering?", a:["Blandning av metaller","Ren metall","Gas"], correct:0, exp:"Ex: stål."},
+
+{level:"A", q:"Varför används legeringar?", a:["Starkare material","Billigare alltid","De är gas"], correct:0, exp:"Bättre egenskaper."},
+
+{level:"C", q:"Vad är rost?", a:["Järnoxid","Vatten","Syre"], correct:0, exp:"Järn + syre."},
+
+{level:"A", q:"Hur skyddar man mot rost?", a:["Måla eller galvanisera","Låta vara","Frysa"], correct:0, exp:"Stoppar syre och vatten."},
+
+{level:"C", q:"Vad är isotop?", a:["Samma ämne olika neutroner","Olika ämne","Gas"], correct:0, exp:"Samma protoner."},
+
+{level:"A", q:"Varför är vissa isotoper radioaktiva?", a:["Instabil kärna","För mycket syre","För lite vatten"], correct:0, exp:"Kärnan sönderfaller."},
+
+{level:"C", q:"Vad är radioaktivitet?", a:["Strålning från kärnor","Ljus","Värme"], correct:0, exp:"Instabila atomkärnor."},
+
+{level:"A", q:"Varför är strålning farlig?", a:["Skadar DNA","Gör kallt","Skapar vatten"], correct:0, exp:"Kan orsaka mutationer."},
+
+{level:"C", q:"Vad är polymer?", a:["Långa molekylkedjor","Atom","Jon"], correct:0, exp:"Plast är polymerer."},
+
+{level:"A", q:"Varför är plast ett miljöproblem?", a:["Bryts ner långsamt","Försvinner snabbt","Skapar syre"], correct:0, exp:"Lång nedbrytningstid."}
+
+
+];
+
+// FLASHCARDS
+let flashIndex = 0;
+let showingAnswer = false;
+
+const flashcards = [
+{q:"Vad är en atom?", a:"Protoner, neutroner, elektroner"},
+{q:"pH < 7?", a:"Surt"},
+{q:"Neutralisation?", a:"Syra + bas → salt + vatten"},
+{q:"CO₂?", a:"Koldioxid"}
+];
+
+function flipCard(){
+    let card = document.getElementById("flashcard");
+    if(!showingAnswer){
+        card.innerText = flashcards[flashIndex].a;
+    } else {
+        flashIndex = (flashIndex+1) % flashcards.length;
+        card.innerText = flashcards[flashIndex].q;
+    }
+    showingAnswer = !showingAnswer;
+}
+
+// QUIZ
+function startQuiz(level){
+    let filtered = questions.filter(q => q.level === level);
+    let box = document.getElementById("quizBox");
+    box.classList.remove("hidden");
+
+    let html = "<h3>Nivå " + level + "</h3>";
+
+    filtered.forEach((q,i)=>{
+        html += "<p><b>" + q.q + "</b></p>";
+        q.a.forEach((alt,j)=>{
+            html += `<label><input type="radio" name="q${i}" value="${j}"> ${alt}</label><br>`;
+        });
+    });
+
+    html += `<button onclick="checkAnswers('${level}')">Rätta</button>`;
+    html += `<p id="result"></p>`;
+
+    box.innerHTML = html;
+}
+
+function checkAnswers(level){
+    let filtered = questions.filter(q => q.level === level);
+    let score = 0;
+
+    filtered.forEach((q,i)=>{
+        let selected = document.querySelector(`input[name="q${i}"]:checked`);
+        if(selected && parseInt(selected.value) === q.correct){
+            score++;
+        }
+    });
+
+    document.getElementById("result").innerText =
+    "Resultat: " + score + "/" + filtered.length;
+}
+
+// DARK MODE
+function toggleDark(){
+    document.body.classList.toggle("dark");
+}
+
+</script>
+
+</body>
+</html>
